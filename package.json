@@ -1,0 +1,56 @@
+{
+  "name": "playwright-test-generator",
+  "version": "1.0.3",
+  "description": "Automated Page Object and Functional Test Generator for Playwright",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "generate-page-object": "./dist/cli/generatePageObject.js",
+    "generate-functional-tests": "./dist/cli/generateFunctionalTests.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublish": "npm run build",
+    "test": "jest",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "page-object-model",
+    "test-generation",
+    "e2e-testing",
+    "typescript",
+    "testing-tools"
+  ],
+  "author": "Keerthi.vasan9790@gmail.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KVN0907/playwright-test-generator.git"
+  },
+  "homepage": "https://github.com/KVN0907/playwright-test-generator#readme",
+  "bugs": {
+    "url": "https://github.com/KVN0907/playwright-test-generator/issues"
+  },
+  "peerDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "inquirer": "^9.2.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/inquirer": "^9.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
